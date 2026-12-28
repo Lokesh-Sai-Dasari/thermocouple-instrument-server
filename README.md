@@ -2,8 +2,6 @@
 
 A thermocouple is the most common industrial temperature sensor: two different metal wires joined at the tip, which produce a few thousandths of a volt that depend on how hot the tip is. This C# project turns that voltage into a temperature, checks the conversion against every value in the official tables, and serves it the way a bench instrument does, as text commands over a network socket.
 
-Built with AI pair-programming (Claude Code); I reviewed and ran it.
-
 The scanner is **simulated**. No hardware was used: channels get a set temperature, and the code adds noise and rounding like a real converter would.
 
 ## What it found
